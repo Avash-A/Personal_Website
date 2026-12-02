@@ -2420,5 +2420,59 @@ a[aria-disabled="true"] { cursor: default; }
   }
 }
 
+// VLSI physical layout and documentation.
+.vlsi-project-page .vlsi-full-layout { margin-top: 1.5rem; text-align: center; }
+.vlsi-project-page .vlsi-full-layout img { display: block; width: 100%; max-width: 1117px; height: auto; margin: 0 auto; }
+.vlsi-project-page .vlsi-full-layout figcaption { margin-top: .75rem; color: var(--color-grey-3); font-size: .9rem; }
+.vlsi-project-page .vlsi-cell-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem; }
+.vlsi-project-page .vlsi-cell-card { min-width: 0; padding: 1rem; border: 1px solid var(--color-grey-5); border-radius: 8px; background: var(--color-grey-6); }
+.vlsi-project-page .vlsi-cell-card img { display: block; width: 100%; height: auto; }
+.vlsi-project-page .vlsi-cell-card h3 { margin-top: 1rem; }
+.vlsi-project-page .vlsi-cell-card p { margin-top: .5rem; line-height: 1.55; }
+.vlsi-project-page .vlsi-cell-card .vlsi-cell-meta { color: var(--color-secondary); font-weight: 600; font-size: .9rem; }
+.vlsi-project-page .vlsi-equation { color: var(--color-white) !important; }
+.vlsi-project-page .vlsi-cell-note { margin-top: 1.25rem; }
+.vlsi-project-page .vlsi-table-wrap { overflow-x: auto; }
+.vlsi-project-page .vlsi-table { width: 100%; border-collapse: collapse; text-align: left; }
+.vlsi-project-page .vlsi-table th, .vlsi-project-page .vlsi-table td { padding: .7rem; border-bottom: 1px solid var(--color-grey-4); vertical-align: top; }
+.vlsi-project-page .vlsi-document-actions { display: flex; flex-wrap: wrap; gap: 1rem; margin-top: 1.5rem; }
+.vlsi-project-page .vlsi-document-actions .main-btn { max-width: 100%; }
+.vlsi-project-page .vlsi-document-actions .btn-icon { flex: 0 0 auto; }
+@media screen and (max-width: 768px) { .vlsi-project-page .vlsi-cell-grid { grid-template-columns: minmax(0, 1fr); } }
+
+// Senior Design IDR diagram and document entry.
+.senior-design-page .senior-idr-diagram figure { margin: 1.5rem auto 0; text-align: center; }
+.senior-design-page .senior-idr-diagram img { display: block; width: 100%; height: auto; margin: 0 auto; }
+.senior-design-page .senior-idr-diagram figcaption { margin-top: .75rem; color: var(--color-grey-3); font-size: .9rem; }
+.senior-design-page .senior-idr-context { margin-top: .75rem; color: var(--color-grey-3); font-size: .9rem; }
+.senior-design-page .senior-idr-entry { max-width: 750px; margin: 1.5rem auto 0; padding: 1.5rem; border: 1px solid var(--color-grey-5); border-radius: 8px; background: var(--color-grey-6); text-align: left; }
+.senior-design-page .senior-idr-entry h3 { color: var(--color-white); text-transform: uppercase; }
+.senior-design-page .senior-idr-entry p { margin-top: .75rem; }
+.senior-design-page .senior-idr-entry .main-btn { width: fit-content; max-width: 100%; margin-top: 1.25rem; }
+.senior-design-page .senior-idr-entry .btn-icon { flex: 0 0 auto; }
+
+// Senior Design poster entry.
+.senior-design-page .senior-poster-entry { margin: 1.5rem auto 0; padding: clamp(1rem, 2vw, 1.5rem); border: 1px solid var(--color-grey-5); border-radius: 8px; background: var(--color-grey-6); text-align: left; }
+.senior-design-page .senior-poster-entry h3 { color: var(--color-white); text-transform: uppercase; }
+.senior-design-page .senior-poster-entry p { margin-top: .75rem; }
+.senior-design-page .senior-poster-preview { display: block; margin-top: 1.25rem; }
+.senior-design-page .senior-poster-preview img { display: block; width: 100%; height: auto; }
+.senior-design-page .senior-poster-entry .main-btn { width: fit-content; max-width: 100%; margin-top: 1.25rem; }
+.senior-design-page .senior-poster-entry .btn-icon { flex: 0 0 auto; }
+
+// Personal blog posts.
+#blogs .blog-posts { display: grid; gap: 2rem; max-width: 1050px; margin: 3rem auto 0; }
+#blogs .personal-blog-post { display: grid; grid-template-columns: minmax(0, 320px) minmax(0, 1fr); gap: clamp(1.5rem, 4vw, 3rem); align-items: center; padding: clamp(1.25rem, 3vw, 2rem); border: 1px solid var(--color-grey-5); border-radius: var(--br-sm-2); background-color: var(--color-primary); box-shadow: var(--box-shadow-1); }
+#blogs .personal-blog-image { min-width: 0; margin: 0; }
+#blogs .personal-blog-image a { display: block; }
+#blogs .personal-blog-image img { display: block; width: 100%; height: auto; border-radius: 8px; }
+#blogs .personal-blog-image figcaption { margin-top: .7rem; color: var(--color-grey-3); font-size: .85rem; line-height: 1.5; }
+#blogs .personal-blog-content { min-width: 0; }
+#blogs .personal-blog-category { color: var(--color-secondary); font-size: .85rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; }
+#blogs .personal-blog-content h3 { margin-top: .5rem; font-size: clamp(1.5rem, 2.5vw, 2rem); line-height: 1.3; }
+#blogs .personal-blog-subtitle { margin-top: .6rem; color: var(--color-grey-1); font-weight: 600; }
+#blogs .personal-blog-content p:not(.personal-blog-category):not(.personal-blog-subtitle) { margin-top: 1.25rem; color: var(--color-grey-2); line-height: 1.8; }
+@media screen and (max-width: 768px) { #blogs .personal-blog-post { grid-template-columns: minmax(0, 1fr); } #blogs .personal-blog-image { max-width: 320px; margin: 0 auto; } }
+
 // Media rules come last so their order is explicit and predictable.
 @include media.responsive;
